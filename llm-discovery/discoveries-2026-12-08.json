@@ -1,0 +1,819 @@
+{
+  "scanDate": "2026-12-08",
+  "models": [
+    {
+      "name": "sglang",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "url": "https://github.com/sgl-project/sglang",
+      "stars": 39545,
+      "language": "Python",
+      "updated": "2026-12-08T03:51:11Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Speech",
+      "description": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, and Speech AI (Automatic Speech Recognition and Text-to-Speech)",
+      "url": "https://github.com/NVIDIA-NeMo/Speech",
+      "stars": 18824,
+      "language": "Python",
+      "updated": "2026-12-08T03:48:11Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "jiuwenswarm",
+      "description": "JiuwenSwarm is an intelligent AI Agent built on openJiuwen. It extends the powerful capabilities of large language models directly to your fingertips through various communication apps you use daily.",
+      "url": "https://github.com/openJiuwen-ai/jiuwenswarm",
+      "stars": 8197,
+      "language": "Python",
+      "updated": "2026-12-07T14:44:45Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "LightLLM",
+      "description": "LightLLM is a Python-based LLM (Large Language Model) inference and serving framework, notable for its lightweight design, easy scalability, and high-speed performance.",
+      "url": "https://github.com/ModelTC/LightLLM",
+      "stars": 4382,
+      "language": "Python",
+      "updated": "2026-12-08T03:32:44Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "inspect_ai",
+      "description": "Inspect: A framework for large language model evaluations",
+      "url": "https://github.com/UKGovernmentBEIS/inspect_ai",
+      "stars": 3462,
+      "language": "Python",
+      "updated": "2026-12-08T03:52:13Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "chitu",
+      "description": "High-performance inference framework for large language models, focusing on efficiency, flexibility, and availability.",
+      "url": "https://github.com/thu-pacman/chitu",
+      "stars": 3012,
+      "language": "Python",
+      "updated": "2026-12-06T07:17:01Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "FlagGems",
+      "description": "FlagGems is an operator library for large language models implemented in the Triton Language.",
+      "url": "https://github.com/flagos-ai/FlagGems",
+      "stars": 1195,
+      "language": "Python",
+      "updated": "2026-12-07T03:19:21Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "kicad-mcp-pro",
+      "description": "MCP server for KiCad, connecting AI agents to schematic and PCB workflows, ERC/DRC validation, DFM checks, BOM analysis, and manufacturing preparation—with controlled edits and human-gated release workflows.",
+      "url": "https://github.com/oaslananka/kicad-mcp-pro",
+      "stars": 287,
+      "language": "Python",
+      "updated": "2026-12-08T02:03:53Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "ras-commander",
+      "description": "The RAS-Commander library provides a python API and agentic features for automating HEC-RAS 6.x and accessing HDF data using Python, built with and driven by large language models.",
+      "url": "https://github.com/gpt-cmdr/ras-commander",
+      "stars": 94,
+      "language": "Python",
+      "updated": "2026-12-04T06:32:31Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "reasonscape",
+      "description": "Information Processing Evaluation for Large Language Models",
+      "url": "https://github.com/the-crypt-keeper/reasonscape",
+      "stars": 71,
+      "language": "Python",
+      "updated": "2026-11-23T23:36:19Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "eval-framework",
+      "description": "Comprehensive LLM evaluation at scale: A production-ready framework for evaluating large language models across multiple benchmarks.",
+      "url": "https://github.com/Aleph-Alpha-Research/eval-framework",
+      "stars": 50,
+      "language": "Python",
+      "updated": "2026-12-04T09:51:14Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "spot",
+      "description": "Trains in 10 minutes. Runs in 100 ms. Open source, multilingual, European. A new class of tiny language models: single-purpose, output-typed micro experts.",
+      "url": "https://github.com/arnepeine/spot",
+      "stars": 35,
+      "language": "Python",
+      "updated": "2026-12-06T07:19:02Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "awesome-llm-tech-reports",
+      "description": "Model releases and technical reports for large language and multimodal models, with a release timeline and a word cloud built from source documents.",
+      "url": "https://github.com/joe1chief/awesome-llm-tech-reports",
+      "stars": 34,
+      "language": "Python",
+      "updated": "2026-12-07T14:51:26Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "contradish",
+      "description": "Contradish detects when large language models give inconsistent/contradictory answers when the same question is asked in slightly different ways. It evaluates whether the conclusions remain consistent",
+      "url": "https://github.com/michelejoseph/contradish",
+      "stars": 15,
+      "language": "Python",
+      "updated": "2026-11-28T03:47:36Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "md-bridge",
+      "description": "Self-hosted document converter built on hand-written heuristics, not language models. Ships PDF ↔ Markdown; the architecture welcomes new format pairs as contributions land. Deterministic by design: same input, same output, every run. FastAPI + React, multi-arch Docker, MIT.",
+      "url": "https://github.com/vinicq/md-bridge",
+      "stars": 6,
+      "language": "Python",
+      "updated": "2026-12-03T10:25:18Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "news-briefing",
+      "description": "A daily news briefing with source links and a public integrity report. A language model selects and summarizes stories from a fixed collection of public feeds.",
+      "url": "https://github.com/elanthus/news-briefing",
+      "stars": 4,
+      "language": "Python",
+      "updated": "2026-12-01T21:28:11Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "tiny-gpt",
+      "description": "Build a Large Language Model from scratch to understand tokenization, embeddings, attention, and Transformer architecture.",
+      "url": "https://github.com/kaisarnajar/tiny-gpt",
+      "stars": 2,
+      "language": "Python",
+      "updated": "2026-12-05T15:22:52Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "NeXgen-Engine",
+      "description": "One Git repo to configure every AI CLI — AGENTS.md, MCP, skills, memory rendered to each tool's native format, checked for drift and synced fail-closed. Linux & Windows released.",
+      "url": "https://github.com/matteopasseri407/NeXgen-Engine",
+      "stars": 2,
+      "language": "Python",
+      "updated": "2026-11-08T20:02:41Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "llm-youtube-landscape-tracker",
+      "description": "Python + Next.js pipeline for collecting YouTube transcripts, extracting LLM topics, and publishing a live, transcript-grounded dashboard that maps how channels cover LLMs, AI agents, coding assistants, model releases, benchmarks, and related developer workflows.",
+      "url": "https://github.com/Gaz-Myaz/llm-youtube-landscape-tracker",
+      "stars": 2,
+      "language": "Python",
+      "updated": "2026-11-12T08:22:02Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "context-pill",
+      "description": "Daily AI releases, tools and techniques for coding agents, each labeled with how it was checked, with public source trust scores.",
+      "url": "https://github.com/agnostify/context-pill",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-11-21T00:14:18Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "conman",
+      "description": "CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation (release code)",
+      "url": "https://github.com/Jacobhhy/conman",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-12-02T02:35:59Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "delivery-agent",
+      "description": "AI delivery manager: sprint planning, async standups, blocker detection, release assessment",
+      "url": "https://github.com/mahmoudsegni/delivery-agent",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-12-02T12:08:02Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "CivicLens",
+      "description": "Municipal statistics for every New Jersey municipality, drawn from federal survey APIs and normalised into comparable series, with a question-answering layer built so that a language model can never produce a number.",
+      "url": "https://github.com/dpat0103/CivicLens",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-12-04T05:53:31Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "readers-digest-opstoil-bot",
+      "description": "A daily digest of your open tickets, new mail and Teams chats, triaged by a language model of your choice (local or hosted), read without changing a thing",
+      "url": "https://github.com/DavidSiegl/readers-digest-opstoil-bot",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-11-27T15:14:04Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Sleep-Consolidating-LLM",
+      "description": "A 0.5B language model that learns new facts by day (in a notebook) and consolidates them at night by dreaming varied practice data into a QLoRA adapter. Dream-diversity regulariser, replay and a KL penalty to the base model limit forgetting. Runs on a 4 GB laptop GPU.",
+      "url": "https://github.com/SahajIVVIX-1/Sleep-Consolidating-LLM",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-12-02T07:22:12Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "mrce",
+      "description": "Answers questions with rules, solvers and checked facts instead of a large language model.",
+      "url": "https://github.com/RandyWilliamMoore/mrce",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-08T02:56:03Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "medical-llm-benchmark",
+      "description": "Evaluating medical error detection and judgment consistency in large language models.",
+      "url": "https://github.com/linmingye-commits/medical-llm-benchmark",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-08T02:38:25Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Game-Agent-Reasoning-Demo",
+      "description": "This is an agent prototype designed for AI in open-world games. It simulates the closed loop of \"perception-decision-action-memory\" in the game environment, demonstrating how to use large language models (LLMs) to achieve long-range task planning and experience reuse.",
+      "url": "https://github.com/shinekkky/Game-Agent-Reasoning-Demo",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-08T03:37:43Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "2509.09723-aligns-unlocking-nomological-networks-in-psychological-measurement-through-a-large",
+      "description": "ALIGNS: Unlocking nomological networks in psychological measurement through a large language model",
+      "url": "https://github.com/ScientistWorld/2509.09723-aligns-unlocking-nomological-networks-in-psychological-measurement-through-a-large",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-08T02:09:32Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Large-Language-Models-and-ChatGPT",
+      "description": "거대언어모델과챗GPT — Final Project: 정상·비정상 프롬프트 판별 챌린지",
+      "url": "https://github.com/HANJUSON/Large-Language-Models-and-ChatGPT",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-21T19:47:01Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "genlayer-milestone-escrow",
+      "description": "MilestoneEscrow — LLM-verified milestone escrow primitive for GenLayer (validator-consensus verdicts release GEN payments)",
+      "url": "https://github.com/District-X/genlayer-milestone-escrow",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-08T02:25:08Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "citegate",
+      "description": "Deterministic RAG & LLM evaluation harness: citation faithfulness, numeric fidelity, selective abstention, and fail-closed CI release gates.",
+      "url": "https://github.com/sadisad/citegate",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-08T03:03:59Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "audits",
+      "description": "Exfiltration reviews of the teemoon stack: can the teemoon app on your device leak your provider keys or your plaintext, and can near.ai's confidential inference path leak your plaintext? Keyed to release commits (client) and attested identities (server). Consumed by the open-source teemoon app.",
+      "url": "https://github.com/teemoonai/audits",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-11T12:54:48Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "aftermarket",
+      "description": "Do public AI safety fixes survive post-release changes? Paper, audit tool and leaderboard for Tiny Aya.",
+      "url": "https://github.com/bennytimz/aftermarket",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-24T09:39:05Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "web-agency-agent",
+      "description": "AI agent I designed to take a client brief to a shipped, verified website: specialist reviewer sub-agents, independent LLM judges on a fixed rubric, a release gate, and an open-source recorder that catches janky motion.",
+      "url": "https://github.com/stefanwakata/web-agency-agent",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-26T23:30:55Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "llm-releases",
+      "description": null,
+      "url": "https://github.com/dannyburke1/llm-releases",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-11T16:57:32Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "zomato-order-intelligence-platform",
+      "description": "Capstone on synthetic food-delivery data: delivery-time and cancellation-risk models, customer segmentation, a RAG support assistant with guardrails, and a FastAPI service with release gates, drift monitoring and responsible-AI docs. Fictional exercise, not affiliated with Zomato.",
+      "url": "https://github.com/Prajwaln08/zomato-order-intelligence-platform",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-07T21:12:43Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "orrery-releases",
+      "description": "Orrery's release channel",
+      "url": "https://github.com/kouji-dev/orrery-releases",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-11T22:03:58Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "ngram-language-model",
+      "description": "N-gram language model in pure Python that learns from Amor de Perdição and writes new text in Camilo Castelo Branco's style.",
+      "url": "https://github.com/DiogoSilva80/ngram-language-model",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-07T02:40:02Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "lexibeat",
+      "description": "Language-learning audio programmes made with LLMs and speech models: a handful of new words, written into a lesson or a story and spoken over calm generated music.",
+      "url": "https://github.com/anton-dergunov/lexibeat",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-08T23:38:56Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "llm-train-eval-gate",
+      "description": "Train language models, evaluate them in levels on held-out data, and release a new version only if it beats the current one. LoRA SFT and DPO recipe for open models.",
+      "url": "https://github.com/kosden6996-cyber/llm-train-eval-gate",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-05T14:59:41Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "token-cost-language",
+      "description": "token-cost-languages: Measured tokenization cost for parallel English, Swedish and Arabic texts across three tokenizers (tiktoken, Hugging Face); showed that Arabic costs 2.9× English on older tokenizers vs 1.4× on newer ones, and that a model with a 50% higher per-token price is 31% cheaper for Arabic. Python, pandas, tiktoken, transformers",
+      "url": "https://github.com/Mk-git-debug/token-cost-language",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-04T17:43:29Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "multimodal-fake-news-detection",
+      "description": "Multi-Modal Fake News Detection Using Vision-Language Models with a Multi-Agent System",
+      "url": "https://github.com/sudarshanpagare/multimodal-fake-news-detection",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-04T12:26:37Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "NewsArticleClassification.",
+      "description": "This project is all about News Article Multiclass Classification using Artificial Intelligence and Machine Learning methods. It uses natural language processing techniques to categorize news articles according to their contents. In this project, different machine learning models are compared in order to find the most efficient one.",
+      "url": "https://github.com/Tanuja-code125/NewsArticleClassification.",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-21T21:43:12Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "LLM-Hypothesis-Generation-Study",
+      "description": "Code for: \"Large Language Models Extend Known Research But Do Not Create New Research Directions\".",
+      "url": "https://github.com/CHAI-UK/LLM-Hypothesis-Generation-Study",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-02T16:35:01Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "ITAI2373-NewsBot-Final",
+      "description": "ITAI 2373 Final Capstone: NewsBot Intelligence System 2.0 with topic modeling, language models, multilingual analysis, conversational AI, Flask/Streamlit web frontend, and research extensions.",
+      "url": "https://github.com/MarineMaaan/ITAI2373-NewsBot-Final",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-01T21:47:02Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Sentiment_Analysis_Render_Prepared-new-",
+      "description": "A Machine Learning-based Sentiment Analysis web application built using Python and Flask. It analyzes user reviews and classifies them into Positive, Negative, or Neutral sentiments using Natural Language Processing (NLP) and a trained Machine Learning model.",
+      "url": "https://github.com/rajshotri55-create/Sentiment_Analysis_Render_Prepared-new-",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-03T07:13:12Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Mathematical-Expansion",
+      "description": "Official repository for \"Flexible Isometric Expansion of Compact Language Models: Preserving Old Knowledge While Enabling New Knowledge Growth\"",
+      "url": "https://github.com/jameszou3721/Mathematical-Expansion",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-30T17:42:12Z",
+      "source": "GitHub"
+    }
+  ],
+  "papers": [
+    {
+      "name": "An EHR foundation model for clinical decision-making in intensive care",
+      "description": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. However, many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densel...",
+      "url": "https://arxiv.org/abs/2612.09222v1",
+      "paperId": "2612.09222v1",
+      "published": "2026-12-05T22:37:43Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Marginal-Utility Gating: Context Engineering by Answer-Movement, Not Intrinsic Relevance",
+      "description": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should b...",
+      "url": "https://arxiv.org/abs/2612.09200v1",
+      "paperId": "2612.09200v1",
+      "published": "2026-12-05T21:51:16Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Outbidding and Outbluffing Elite Humans: Mastering Liar's Poker via Self-Play and Reinforcement Learning",
+      "description": "AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty. While recent breakthroughs have matched elite human play at no-limit Texas hold'em (NLTH), the multi-player dynamics are ...",
+      "url": "https://arxiv.org/abs/2612.09196v1",
+      "paperId": "2612.09196v1",
+      "published": "2026-12-05T21:46:27Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback",
+      "description": "Gender bias in LLM-generated formative feedback is increasingly documented as an educational fairness concern, yet current evaluation methods often compress disparities into whole-response scores that obscure where bias occurs and what it means pedagogically. We develop a span-level approach for aud...",
+      "url": "https://arxiv.org/abs/2612.09188v1",
+      "paperId": "2612.09188v1",
+      "published": "2026-12-05T21:33:30Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "TokenSpend: Performance--Cost Management for Multi-Model LLM Routing",
+      "description": "The proposed TokenSpend is a performance and cost aware framework for multi-model large language model (LLM) task routing.   Given a set of models with varying costs and task-solving capabilities, a routing system must select the model that best balances performance and token expenditure.   Existing...",
+      "url": "https://arxiv.org/abs/2612.09187v1",
+      "paperId": "2612.09187v1",
+      "published": "2026-12-05T21:32:54Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "\"The Robot Was Listening to Me\": Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration",
+      "description": "Users' characteristics---such as cognitive profiles or social motivations---shape how they engage with robots in everyday settings, indicating the importance of considering user diversity in Human-Robot Interaction (HRI). In particular, neurodivergent (ND) users' motivations and interaction patterns...",
+      "url": "https://arxiv.org/abs/2612.09151v1",
+      "paperId": "2612.09151v1",
+      "published": "2026-12-05T20:09:39Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Tacit Data Work: Eliciting Expertise in Human-Agent Collaborative Data Work",
+      "description": "Data work depends on domain knowledge that experts often struggle to articulate: practitioners and community members recognize when a record is anomalous, an annotation is wrong, or a depiction is inappropriate, yet the basis for these judgments often remains tacit or embodied. As LLMs and agents ta...",
+      "url": "https://arxiv.org/abs/2612.09122v1",
+      "paperId": "2612.09122v1",
+      "published": "2026-12-05T19:04:54Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Token or Truth? Testing Whether Linear Probes Track Falsity or Affirmation",
+      "description": "Linear probes are increasingly used to detect unsafe properties such as deception in large language models (LLMs). However, high predictive accuracy does not establish that a probe measures the intended property rather than a correlated alternative. We investigate this problem through a controlled r...",
+      "url": "https://arxiv.org/abs/2612.09097v1",
+      "paperId": "2612.09097v1",
+      "published": "2026-12-05T18:21:15Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces",
+      "description": "Personal AI assistants must connect a user's everyday experience with their preferences, evolving circumstances, and immediate needs. Existing benchmarks evaluate personalized assistants on chat histories, synthetic profiles, or short recordings rather than on months of real-world experience. We col...",
+      "url": "https://arxiv.org/abs/2612.09085v1",
+      "paperId": "2612.09085v1",
+      "published": "2026-12-05T18:00:04Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing",
+      "description": "Open-ended questions once helped screen out survey bots that gave duplicative or nonsensical answers. Large language models (LLMs) can now give plausible answers. We show that the surviving human/LLM signal on short open-ends is largely respondent effort. Real respondents satisfice, giving short, lo...",
+      "url": "https://arxiv.org/abs/2612.09082v1",
+      "paperId": "2612.09082v1",
+      "published": "2026-12-05T17:54:10Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Dhīr: Sovereign Compact Foundation Models Pretrained from Scratch on TPUs",
+      "description": "We present Dhīr, a family of compact foundation models pretrained from random initialisation by ZenteiQ for offline use on edge devices in industrial, network-denied and privacy-sensitive settings. Dhīr 2B is a dense transformer with 2.03 billion parameters, and Dhīr 5B a mixture-of-experts model wi...",
+      "url": "https://arxiv.org/abs/2612.09052v1",
+      "paperId": "2612.09052v1",
+      "published": "2026-12-05T17:23:51Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Verbind: A Universal Spatial Client and Consent-Gated Runtime for ECMA-430 NLIP Agents",
+      "description": "The growing number of AI agents available for travel, finance, and other high-impact tasks has become a significant coordination concern. Users often copy and forward the results of these agents across separate applications to complete a task that crosses organizations. Proactively connecting agents...",
+      "url": "https://arxiv.org/abs/2612.09034v1",
+      "paperId": "2612.09034v1",
+      "published": "2026-12-05T16:58:29Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Neural Collapse-Informed Initialization with Perturbation Injection in Classification-based Metric Learning",
+      "description": "Recent studies have revealed Neural Collapse (NC) in deep classifiers, where last-layer weights and features align into an equiangular tight frame (ETF), concentrating class information along specific embedding directions. However, conventional fine-tuning typically disregards this structure, initia...",
+      "url": "https://arxiv.org/abs/2612.08641v1",
+      "paperId": "2612.08641v1",
+      "published": "2026-12-05T07:20:30Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Unbind, Edit, Then Rebind: On Adaptive Editing for Composed Image Retrieval",
+      "description": "Composed Image Retrieval aims to retrieve the target image given a reference image and a textual modification. Existing methods either overlook fine-grained editing on image components or rely on direct alignment in the fine-grained level without holistic semantics. To address this issue, we propose...",
+      "url": "https://arxiv.org/abs/2612.08640v1",
+      "paperId": "2612.08640v1",
+      "published": "2026-12-05T07:17:17Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "A population-scale multimodal atlas reveals the information boundaries of skin imaging",
+      "description": "Here, we constructed the Skin Image Information Boundary Atlas (SIIBA) using paired RGB, parallel-polarized (PLH), cross-polarized (PLV), and UV images from 109,489 individuals. RGB shared more pixel-level information with either polarized modality than with UV. Across estimator settings, image reso...",
+      "url": "https://arxiv.org/abs/2612.08639v1",
+      "paperId": "2612.08639v1",
+      "published": "2026-12-05T07:16:12Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization",
+      "description": "AI-text localization must combine a semantic sentence decision with token-level generation evidence, although the two signals use different representations and resolutions. FoundationLoc keeps a frozen semantic sentence logit as the output anchor and learns a contextual additive correction from surp...",
+      "url": "https://arxiv.org/abs/2612.08630v1",
+      "paperId": "2612.08630v1",
+      "published": "2026-12-05T06:50:07Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+      "description": "Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token impor...",
+      "url": "https://arxiv.org/abs/2612.08622v1",
+      "paperId": "2612.08622v1",
+      "published": "2026-12-05T06:37:53Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+      "description": "An attacker who alters the weights, the instruction, or the camera images of a vision-language-action (VLA) policy can make the robot drop an object, push with excessive force, or move at excessive speed. The owner cannot certify these components before deployment and must stop the harms at run time...",
+      "url": "https://arxiv.org/abs/2612.08621v1",
+      "paperId": "2612.08621v1",
+      "published": "2026-12-05T06:37:50Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials",
+      "description": "World models let a robot plan by predicting the outcomes of its commands before executing them. Once trained, however, a world model is frozen at the physics of its training data, while the physics of a deployed robot can change at any time. For instance, when a motor starts responding more strongly...",
+      "url": "https://arxiv.org/abs/2612.08607v1",
+      "paperId": "2612.08607v1",
+      "published": "2026-12-05T06:00:49Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "PhySpark: Physics-Aligned Post-Training for Video World Models",
+      "description": "While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accurately. To address this limitation, we propose PhySpark, a novel post-training framework that leverages simple, idealized rigid-body simulations, analogous t...",
+      "url": "https://arxiv.org/abs/2612.08573v1",
+      "paperId": "2612.08573v1",
+      "published": "2026-12-05T04:55:15Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning",
+      "description": "Reinforcement learning from human feedback (RLHF) with proximal policy optimization (PPO) is widely used but often yields less diverse outputs than supervised fine-tuning, suggesting an effect in which the policy's support contracts during on-policy optimization. We formalize this \"policy contractio...",
+      "url": "https://arxiv.org/abs/2612.08568v1",
+      "paperId": "2612.08568v1",
+      "published": "2026-12-05T04:47:13Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
+      "description": "Telecommunications applications increasingly rely on question answering (QA) for standards interpretation, troubleshooting, and operational support. In these settings, answers must be correct, attributable, and compliant with disclosure policy. We present Provenance-Aware Graph-Oriented Retrieval-Au...",
+      "url": "https://arxiv.org/abs/2612.08561v1",
+      "paperId": "2612.08561v1",
+      "published": "2026-12-05T04:36:28Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "PI-SAE: Aligning Sparse Autoencoders with Shape-Part Concepts for 3D Multimodal Foundation Models",
+      "description": "Pretrained 3D multimodal foundation models learn rich point-cloud representations, yet their internal representations remain largely opaque. Sparse autoencoders (SAEs) offer a promising approach to concept-level interpretation by decomposing dense representations into sparse latent directions. Altho...",
+      "url": "https://arxiv.org/abs/2612.08557v1",
+      "paperId": "2612.08557v1",
+      "published": "2026-12-05T04:30:33Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Representing Text for Continuous Diffusion Language Models",
+      "description": "Continuous diffusion language models (DLMs) generate text by updating continuous states and recovering discrete tokens from them. Representation choice determines the objects being generated and shapes model training, text recovery, generation capabilities, and computational cost. Existing surveys c...",
+      "url": "https://arxiv.org/abs/2612.08555v1",
+      "paperId": "2612.08555v1",
+      "published": "2026-12-05T04:28:27Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Transferable Base Learning with Class-generic Representations for Incremental Few-Shot Semantic Segmentation",
+      "description": "Incremental Few-shot Semantic Segmentation (IFSS) aims to continually extend a segmentation model to novel classes using only a few annotated samples while preserving previously learned knowledge. Recent IFSS methods have achieved significant progress by exploiting the stable semantic priors of visi...",
+      "url": "https://arxiv.org/abs/2612.08551v1",
+      "paperId": "2612.08551v1",
+      "published": "2026-12-05T04:25:00Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+      "description": "LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive t...",
+      "url": "https://arxiv.org/abs/2612.08550v1",
+      "paperId": "2612.08550v1",
+      "published": "2026-12-05T04:24:29Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Counterfactual Concept Edits for Grounded Analysis of Representations and Steering in Vision Models",
+      "description": "Vision foundation models such as CLIP, DINOv2 and SigLIP can encode biases and rely on spurious features. Steering addresses this by editing internal representations at inference time to add or remove a concept. However, steering is often unreliable, as an intervention that works on some inputs has ...",
+      "url": "https://arxiv.org/abs/2612.08545v1",
+      "paperId": "2612.08545v1",
+      "published": "2026-12-05T04:15:45Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games",
+      "description": "LLMs are fluent in high-resource languages but linguistically unreliable in low-resource ones, which limits applications that depend on correct grammar. We present UDGames v1, an open-source framework that uses Universal Dependencies (UD) as a common layer for verifying LLM-generated and player text...",
+      "url": "https://arxiv.org/abs/2612.08544v1",
+      "paperId": "2612.08544v1",
+      "published": "2026-12-05T04:13:44Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
+      "description": "Games provide controllable microcosms of the real world, where reconstruction requires recovering visual appearance and the complex dynamics governing action-driven evolution. We introduce GameRecon-Bench, a benchmark comprising 32 games implemented using browser-based technologies, Three.js, and Go...",
+      "url": "https://arxiv.org/abs/2612.08539v1",
+      "paperId": "2612.08539v1",
+      "published": "2026-12-05T04:09:23Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Cross-View Predictive Uncertainty Alignment for Bird's-Eye-View Segmentation from Multi-Camera Images",
+      "description": "Bird's-eye-view semantic segmentation (BEVSS) from multi-camera images supports autonomous-vehicle planning and control. Reliable BEVSS requires accurate segmentation and calibrated uncertainty estimates under distribution shifts. Existing uncertainty quantification (UQ) approaches, including dropou...",
+      "url": "https://arxiv.org/abs/2612.08529v1",
+      "paperId": "2612.08529v1",
+      "published": "2026-12-05T03:54:40Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+      "description": "Agentic video generation systems can organize extended narratives, but sustaining a continuous long take requires their decisions to remain grounded in a shared, evolving world. The camera must traverse compatible spaces, revisits must preserve interaction outcomes, and historical images must be ass...",
+      "url": "https://arxiv.org/abs/2612.08518v1",
+      "paperId": "2612.08518v1",
+      "published": "2026-12-05T03:24:19Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "What LLM Agreement Can and Cannot Do for Grammatical Error Correction: Corpus Construction and Reference-Based Evaluation",
+      "description": "Multiple large language models (LLMs) can now correct the same learner text at little cost. When they agree, how useful is that agreement for building grammatical error correction corpora and the references used to evaluate systems? We argue that agreement should be recorded as evidence, not used as...",
+      "url": "https://arxiv.org/abs/2612.08502v1",
+      "paperId": "2612.08502v1",
+      "published": "2026-12-05T02:48:32Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "BioThread: Tracing Claim-Evidence Reasoning in Biomedical Scientific Figures",
+      "description": "Conclusions in biomedical research papers often depend on integrating results from multiple experiments reported across different figures. Vision-language models could help researchers synthesize this evidence by explaining how individual experimental results support a broader conclusion. This requi...",
+      "url": "https://arxiv.org/abs/2612.08496v1",
+      "paperId": "2612.08496v1",
+      "published": "2026-12-05T02:36:05Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
+      "description": "Single-workflow browser benchmarks are saturating: top closed agents exceed 90% success on our prior 113-task suite (Simulations), yet fail on real office work combining conflicting policies, linked spreadsheet repair, collateral safety, and finite step budgets. We introduce DeepWork, a 306-task liv...",
+      "url": "https://arxiv.org/abs/2612.08483v1",
+      "paperId": "2612.08483v1",
+      "published": "2026-12-05T02:03:18Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning",
+      "description": "Continually adapting large language models to new domains risks erasing capabilities acquired during pretraining. Self-Distillation Fine-Tuning (SDFT) mitigates this problem by using a demonstration-conditioned version of the model as an on-policy teacher. We show, however, that although this teache...",
+      "url": "https://arxiv.org/abs/2612.08430v1",
+      "paperId": "2612.08430v1",
+      "published": "2026-12-04T23:49:00Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "RAGOR-CT: Learning Where and How to Retrieve Organ-Specific Evidence via Reinforcement Learning for 3D CT Radiology Report Generation",
+      "description": "Generating clinically accurate reports from 3D computed tomography (CT) requires capturing patient-specific findings across multiple anatomical regions. Although retrieval-augmented generation (RAG) provides complementary clinical context, retrieved passages may contain mismatched findings, and quer...",
+      "url": "https://arxiv.org/abs/2612.08414v1",
+      "paperId": "2612.08414v1",
+      "published": "2026-12-04T23:23:02Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Small Vision-Language Models See More Than They Say: Label-Free Self-Teaching from Their Own Attention",
+      "description": "Small vision-language models (VLMs) often attend to the right objects when answering a spatial question, yet still give the wrong answer. We turn that disconnect into a label-free training signal. From a single frozen forward pass, we read each named object's location from the model's own attention ...",
+      "url": "https://arxiv.org/abs/2612.08398v1",
+      "paperId": "2612.08398v1",
+      "published": "2026-12-04T22:59:38Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Nostrano: Native Italian Retrieval Data and a Compact Reranker Trained on It",
+      "description": "Most Italian training data for neural retrieval is machine-translated from English, and almost none of it covers legislation. We present Nostrano, an openly licensed Italian retrieval dataset generated by a local LLM from 33,617 passages of native Italian text (Wikipedia and national legislation fro...",
+      "url": "https://arxiv.org/abs/2612.08384v1",
+      "paperId": "2612.08384v1",
+      "published": "2026-12-04T22:41:40Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation",
+      "description": "As Large Language Models (LLMs) take part in human co-creation and group decision-making, they must be able to trace where an idea came from and what became of it. However, current evaluations of LLM creativity focus on the creative product, leaving the deliberative process, how ideas spark, drift a...",
+      "url": "https://arxiv.org/abs/2612.08376v1",
+      "paperId": "2612.08376v1",
+      "published": "2026-12-04T22:30:39Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+      "description": "How do vision-language models (VLMs) use information from images? In this paper, we run a suite of interpretability experiments on three VLMs (Emu3-Chat, Janus-Pro, and Qwen2.5-VL) doing an object recognition task to investigate how information from images becomes verbalizable in models. Our primary...",
+      "url": "https://arxiv.org/abs/2612.08358v1",
+      "paperId": "2612.08358v1",
+      "published": "2026-12-04T22:03:17Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
+      "description": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model of reality. The debate has focused on how similar two representations are, leaving open which content the similarity comes from. This study ...",
+      "url": "https://arxiv.org/abs/2612.08354v1",
+      "paperId": "2612.08354v1",
+      "published": "2026-12-04T22:00:00Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "description": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completin...",
+      "url": "https://arxiv.org/abs/2612.08340v1",
+      "paperId": "2612.08340v1",
+      "published": "2026-12-04T21:44:37Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    }
+  ],
+  "totalModels": 48,
+  "totalPapers": 42
+}
