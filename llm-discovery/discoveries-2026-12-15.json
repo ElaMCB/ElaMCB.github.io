@@ -1,0 +1,666 @@
+{
+  "scanDate": "2026-12-15",
+  "models": [
+    {
+      "name": "sglang",
+      "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
+      "url": "https://github.com/sgl-project/sglang",
+      "stars": 39866,
+      "language": "Python",
+      "updated": "2026-12-15T11:45:50Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "jiuwenswarm",
+      "description": "JiuwenSwarm is an intelligent AI Agent built on openJiuwen. It extends the powerful capabilities of large language models directly to your fingertips through various communication apps you use daily.",
+      "url": "https://github.com/openJiuwen-ai/jiuwenswarm",
+      "stars": 7014,
+      "language": "Python",
+      "updated": "2026-12-15T09:42:52Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "LightLLM",
+      "description": "LightLLM is a Python-based LLM (Large Language Model) inference and serving framework, notable for its lightweight design, easy scalability, and high-speed performance.",
+      "url": "https://github.com/ModelTC/LightLLM",
+      "stars": 4386,
+      "language": "Python",
+      "updated": "2026-12-14T03:11:16Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "FlagGems",
+      "description": "FlagGems is an operator library for large language models implemented in the Triton Language.",
+      "url": "https://github.com/flagos-ai/FlagGems",
+      "stars": 1198,
+      "language": "Python",
+      "updated": "2026-12-15T05:12:32Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "kicad-mcp-pro",
+      "description": "MCP server for KiCad, connecting AI agents to schematic and PCB workflows, ERC/DRC validation, DFM checks, BOM analysis, and manufacturing preparation—with controlled edits and human-gated release workflows.",
+      "url": "https://github.com/oaslananka/kicad-mcp-pro",
+      "stars": 303,
+      "language": "Python",
+      "updated": "2026-12-15T02:44:56Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "fsm_llm",
+      "description": "A Finite State Machine hybrid with Large Language Models",
+      "url": "https://github.com/NikolasMarkou/fsm_llm",
+      "stars": 18,
+      "language": "Python",
+      "updated": "2026-11-19T11:00:08Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "md-bridge",
+      "description": "Self-hosted document converter built on hand-written heuristics, not language models. Ships PDF ↔ Markdown; the architecture welcomes new format pairs as contributions land. Deterministic by design: same input, same output, every run. FastAPI + React, multi-arch Docker, MIT.",
+      "url": "https://github.com/vinicq/md-bridge",
+      "stars": 5,
+      "language": "Python",
+      "updated": "2026-12-14T09:26:25Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "dafeiyu",
+      "description": "大肥鱼（DaFeiYu）— 跑在 QQ 上的自托管 AI 聊天角色。AstrBot + NapCat (OneBot v11) + DeepSeek；Windows 一键包在 Releases。Self-hosted AI companion for QQ.",
+      "url": "https://github.com/Wizard-CY/dafeiyu",
+      "stars": 4,
+      "language": "Python",
+      "updated": "2026-11-21T17:06:40Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "news-briefing",
+      "description": "A daily news briefing with source links and a public integrity report. A language model selects and summarizes stories from a fixed collection of public feeds.",
+      "url": "https://github.com/elanthus/news-briefing",
+      "stars": 4,
+      "language": "Python",
+      "updated": "2026-12-01T21:28:11Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Lost-in-Middle-Tester",
+      "description": "A CLI tool to test and visualize the \"Lost-in-the-Middle\" phenomenon in Large Language Models.  一个用于测试和可视化大语言模型\"Lost-in-the-Middle\"现象的命令行工具。",
+      "url": "https://github.com/PerryLink/Lost-in-Middle-Tester",
+      "stars": 3,
+      "language": "Python",
+      "updated": "2026-11-23T09:19:32Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "LLM-Stress-Test-CLI",
+      "description": "A professional concurrent stress testing tool for Large Language Models. Test P99 latency, TTFT (Time To First Token), and token generation speed of your deployed models. 一个专业的大语言模型并发压测工具。测试部署模型的P99延迟、首字延迟(TTFT)和Token生成速度。",
+      "url": "https://github.com/PerryLink/LLM-Stress-Test-CLI",
+      "stars": 3,
+      "language": "Python",
+      "updated": "2026-11-23T09:19:42Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "GPT-Rosetta-Stone",
+      "description": "A unified API parameter conversion tool for large language models, supporting OpenAI, Ernie, Qwen and more.统一的大模型 API 参数转换工具,支持 OpenAI、文心、通义等多家提供商。",
+      "url": "https://github.com/PerryLink/GPT-Rosetta-Stone",
+      "stars": 3,
+      "language": "Python",
+      "updated": "2026-11-23T09:19:14Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Jailbreak-Detector",
+      "description": "A high-performance jailbreak prompt detector using the Aho-Corasick algorithm to identify and block malicious prompt attacks against Large Language Models.  一个高效的越狱提示词检测工具，使用 Aho-Corasick 算法识别和拦截针对大语言模型的恶意提示词攻击。",
+      "url": "https://github.com/PerryLink/Jailbreak-Detector",
+      "stars": 3,
+      "language": "Python",
+      "updated": "2026-11-23T09:19:12Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "agent-reliability-platform",
+      "description": "Release control for AI agents that take real actions: test every version against scenarios, faults and attacks, let a versioned policy decide whether it ships, and watch production with signed tool-call receipts.",
+      "url": "https://github.com/negativexq/agent-reliability-platform",
+      "stars": 2,
+      "language": "Python",
+      "updated": "2026-12-13T19:06:23Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "SentriAI-security",
+      "description": "AI-powered platform for evaluating the security of Large Language Models with threat intelligence, behavioral analytics, MITRE ATLAS mapping, and compliance monitoring.",
+      "url": "https://github.com/Tanishq-mellu/SentriAI-security",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-12-15T11:35:24Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Multi-Priority-Resource-Allocation-in-UAV-Networks-research",
+      "description": "Priority-Aware Resource Allocation in UAV Networks via Uncertainty-Guided DRL and Large Language Model Arbitration",
+      "url": "https://github.com/tra134/Multi-Priority-Resource-Allocation-in-UAV-Networks-research",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-11-21T20:37:03Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "CivicLens",
+      "description": "Municipal statistics for every New Jersey municipality, drawn from federal survey APIs and normalised into comparable series, with a question-answering layer built so that a language model can never produce a number.",
+      "url": "https://github.com/dpat0103/CivicLens",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-12-04T05:53:31Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "readers-digest-opstoil-bot",
+      "description": "A daily digest of your open tickets, new mail and Teams chats, triaged by a language model of your choice (local or hosted), read without changing a thing",
+      "url": "https://github.com/DavidSiegl/readers-digest-opstoil-bot",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-11-27T15:14:04Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "buddy",
+      "description": "Walks new engineers through clunky work software (PLM, SRM, ERP), click by click, or clicks for them. Offline voice dictation into any app in 15 language choices (beats Windows speech). Can run fully on local models. Windows + Mac (Lite).",
+      "url": "https://github.com/juw12/buddy",
+      "stars": 1,
+      "language": "Python",
+      "updated": "2026-11-17T17:42:11Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "AI-mental-health-chatbot",
+      "description": "An AI mental health chatbot is a conversational software program that uses artificial intelligence—such as rule-based logic, machine learning, or generative large language models (LLMs)—to interact with people via text or voice around emotional well-being, stress, and mental health. Rather than replacing licensed clinicians.",
+      "url": "https://github.com/RanganathNallabothu/AI-mental-health-chatbot",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T10:54:53Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "AI-Knowledge-Assistant",
+      "description": "Document Intelligence Platform powered by RAG and Large Language Models",
+      "url": "https://github.com/WojtekJonczyk8/AI-Knowledge-Assistant",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-14T23:51:00Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "coordinated-preference-elicitation",
+      "description": "Research data and code for coordinated preference elicitation in multi-criteria group decision-making under resource constraints with applications to large language model alignment",
+      "url": "https://github.com/QT888995/coordinated-preference-elicitation",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-14T01:55:26Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Lab_11",
+      "description": "The aim of this lab is to train and save a logistic regression classifier, load the saved model in an interactive Streamlit application, and use a large language model (LLM) to assist with basic data exploration and cleaning. You will verify the LLM’s suggestion using the actual dataset before applying it.",
+      "url": "https://github.com/ahsanidrees394/Lab_11",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T10:01:36Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "LLM",
+      "description": "Large Language Modeling Technology",
+      "url": "https://github.com/ai-crystal/LLM",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-01T10:11:34Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "ai-progressive-delivery",
+      "description": "AI-assisted progressive delivery on Kubernetes: canary releases with auto-rollback, SLO burn-rate alerts, and an LLM agent that diagnoses incidents and drafts postmortems.",
+      "url": "https://github.com/jahnavipamulapati/ai-progressive-delivery",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T10:46:35Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "my-ai-portfolio-template.",
+      "description": "AI-powered release notes generator using Git commits and Groq LLMs",
+      "url": "https://github.com/rijocarnelian316/my-ai-portfolio-template.",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T07:25:24Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "llm-release-gate",
+      "description": "Reproducible LLM evaluation, regression detection, and explainable release decisions.",
+      "url": "https://github.com/SadFrog31/llm-release-gate",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-12T10:19:46Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "ARWA",
+      "description": "Retrieval-augmented research assistant for PDF collections: page-level citations checked by a fail-closed verifier, SSE answers released only after verification, per-session document isolation, and an offline Recall@K/MRR evaluation harness. LangGraph, FAISS, SQLite, FastAPI + Next.js.",
+      "url": "https://github.com/krishkdev/ARWA",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T09:36:55Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "chartguard",
+      "description": "Guardrails for LLM chart summaries: a PHI boundary, a claim-level verifier and an omission audit over FHIR charts, with a rules-vs-model router, fault injection and a release gate. Synthetic data.",
+      "url": "https://github.com/pritichaudhariii/chartguard",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T08:34:14Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "indic-bench",
+      "description": "Code and released scores for: System One Decision Models Match or Outperform an LLM Judge at Physician-Validated Rubric Grading, at a Fraction of the Cost",
+      "url": "https://github.com/CRASH-Lab/indic-bench",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-05T11:22:38Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "tawjih-ai",
+      "description": "Tawjih AI (توجيه الذكي) : Tawjih with an AI assistant and Agent Zero Lite in one folder; Tawjih kept as released",
+      "url": "https://github.com/AlmodinyMk/tawjih-ai",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T09:26:41Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "ta-grader",
+      "description": "LLM grading assistant for short-answer questions: rubric-based grading with evidence, tiered TA review, approval before release, and precedents the agent reuses.",
+      "url": "https://github.com/PanLu09/ta-grader",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T00:15:00Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "remand",
+      "description": "REMAND — a release check for coding agents: runs the repo's own checks, then audits the whole record (up to 3.5M tokens) in one SubQ Snap 1.3 triage + Savant 1.4 pass. 63-mission pre-registered Remand-Bench, losses published.",
+      "url": "https://github.com/Dewars30/remand",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-14T19:19:36Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "llmops-release-monitor",
+      "description": "Eval-gated promotion, canary rollback, drift and cost monitoring, with a tamper-evident log",
+      "url": "https://github.com/mpuodziukas-labs/llmops-release-monitor",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-11-18T22:00:39Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "news-brain-alignment",
+      "description": "Data and analysis code for 'Simple personalized in-context learning aligns large language models with human information preferences and brain representations'",
+      "url": "https://github.com/Neptune0108l/news-brain-alignment",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-15T06:31:35Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "verified-consolidation",
+      "description": "Teach language models new facts without forgetting old ones: a verifier-gated memory consolidation engine + continual-learning benchmark.",
+      "url": "https://github.com/AdarshJ173/verified-consolidation",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-14T07:01:53Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "Text-to-SQL-Assistant-with-a-Local-LLM",
+      "description": "Ask questions about 349,563 New Jersey mortgage applications in plain English. A small local language model writes the SQL, the query runs on a remote PostgreSQL server, and the model explains the answer in a sentence or two.",
+      "url": "https://github.com/ManavJhala/Text-to-SQL-Assistant-with-a-Local-LLM",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-11T18:28:30Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "kaz-news",
+      "description": "The system analyzes the text of the news in the Kazakh language and automatically identifies its thematic category through the machine learning model.",
+      "url": "https://github.com/nurali22-WR/kaz-news",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-11T06:24:19Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "newsbot",
+      "description": "Reads 29 Vietnamese and world news feeds, groups them into stories with cheap language models, and posts a #breaking feed and a daily briefing to Discord.",
+      "url": "https://github.com/TheDLCrimson/newsbot",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-08T04:39:40Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "ngram-language-model",
+      "description": "N-gram language model in pure Python that learns from Amor de Perdição and writes new text in Camilo Castelo Branco's style.",
+      "url": "https://github.com/DiogoSilva80/ngram-language-model",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-07T02:40:02Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "llm-train-eval-gate",
+      "description": "Train language models, evaluate them in levels on held-out data, and release a new version only if it beats the current one. LoRA SFT and DPO recipe for open models.",
+      "url": "https://github.com/kosden6996-cyber/llm-train-eval-gate",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-05T14:59:41Z",
+      "source": "GitHub"
+    },
+    {
+      "name": "token-cost-language",
+      "description": "token-cost-languages: Measured tokenization cost for parallel English, Swedish and Arabic texts across three tokenizers (tiktoken, Hugging Face); showed that Arabic costs 2.9× English on older tokenizers vs 1.4× on newer ones, and that a model with a 50% higher per-token price is 31% cheaper for Arabic. Python, pandas, tiktoken, transformers",
+      "url": "https://github.com/Mk-git-debug/token-cost-language",
+      "stars": 0,
+      "language": "Python",
+      "updated": "2026-12-04T17:43:29Z",
+      "source": "GitHub"
+    }
+  ],
+  "papers": [
+    {
+      "name": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "description": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. Ho...",
+      "url": "https://arxiv.org/abs/2612.22959v1",
+      "paperId": "2612.22959v1",
+      "published": "2026-12-14T18:59:36Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "description": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language m...",
+      "url": "https://arxiv.org/abs/2612.22952v1",
+      "paperId": "2612.22952v1",
+      "published": "2026-12-14T18:59:13Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "description": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state...",
+      "url": "https://arxiv.org/abs/2612.22951v1",
+      "paperId": "2612.22951v1",
+      "published": "2026-12-14T18:59:05Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "description": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at tas...",
+      "url": "https://arxiv.org/abs/2612.22942v1",
+      "paperId": "2612.22942v1",
+      "published": "2026-12-14T18:58:06Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "description": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-a...",
+      "url": "https://arxiv.org/abs/2612.22939v1",
+      "paperId": "2612.22939v1",
+      "published": "2026-12-14T18:57:58Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "description": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-...",
+      "url": "https://arxiv.org/abs/2612.22933v1",
+      "paperId": "2612.22933v1",
+      "published": "2026-12-14T18:57:06Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "description": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 36...",
+      "url": "https://arxiv.org/abs/2612.22924v1",
+      "paperId": "2612.22924v1",
+      "published": "2026-12-14T18:55:40Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+      "description": "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared ...",
+      "url": "https://arxiv.org/abs/2612.22920v1",
+      "paperId": "2612.22920v1",
+      "published": "2026-12-14T18:54:04Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+      "description": "World-action models (WAMs), which jointly predict robot actions and future visual observations, have emerged as a promising approach to robot manipulation. Adapting them to a new robot embodiment or task, however, often requires costly demonstrations. With one demonstration per task on LIBERO, we fi...",
+      "url": "https://arxiv.org/abs/2612.22905v1",
+      "paperId": "2612.22905v1",
+      "published": "2026-12-14T18:49:33Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Code-Switching Ability Emerges From Bilingual Pre-Training",
+      "description": "Bilingual speakers routinely code-switch, alternating between languages within one utterance. Multilingual language models also display the ability to code-switch, despite mixed-language text making up a tiny fraction of their pre-training distribution. How code-switching comes about in language mod...",
+      "url": "https://arxiv.org/abs/2612.22901v1",
+      "paperId": "2612.22901v1",
+      "published": "2026-12-14T18:47:20Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+      "description": "Routing among small language models is often motivated by the oracle gap: the accuracy a perfect per-query selector would gain over the best single model in a fixed pool. We ask what bounds that gain when every model is small. Across 22 instruction-tuned models from 0.27B to 4.3B parameters on four ...",
+      "url": "https://arxiv.org/abs/2612.22896v1",
+      "paperId": "2612.22896v1",
+      "published": "2026-12-14T18:46:24Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+      "description": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservation -- is typically confounded by uneven pretraining exposure and non-isomorphic benchmarks. We comp...",
+      "url": "https://arxiv.org/abs/2612.22881v1",
+      "paperId": "2612.22881v1",
+      "published": "2026-12-14T18:40:46Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+      "description": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that function as beliefs, desires, or intentions. We argue that, as currently practiced, attitude attribu...",
+      "url": "https://arxiv.org/abs/2612.22864v1",
+      "paperId": "2612.22864v1",
+      "published": "2026-12-14T18:31:53Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Reins: Agentic Autonomous Driving",
+      "description": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from sensor inputs alone. To evaluate Agentic Autonomous Driving, Reins runs a general-purpose agent on ...",
+      "url": "https://arxiv.org/abs/2612.22840v1",
+      "paperId": "2612.22840v1",
+      "published": "2026-12-14T18:15:58Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+      "description": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble jigsaw puzzles and 3D...",
+      "url": "https://arxiv.org/abs/2612.22831v1",
+      "paperId": "2612.22831v1",
+      "published": "2026-12-14T18:10:32Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+      "description": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information ...",
+      "url": "https://arxiv.org/abs/2612.22815v1",
+      "paperId": "2612.22815v1",
+      "published": "2026-12-14T18:01:33Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+      "description": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these forms requires experts or large language models (LLMs) to write dedicated code for every problem, a cos...",
+      "url": "https://arxiv.org/abs/2612.22806v1",
+      "paperId": "2612.22806v1",
+      "published": "2026-12-14T17:57:26Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+      "description": "Personal preferences shape real-world decisions through rich structures, including composition, priority, trade-offs, contextual scope, optimization, and temporal ordering. Automated planners acting on users' behalf must honour these structures as stated in natural language, yet they have historical...",
+      "url": "https://arxiv.org/abs/2612.22794v1",
+      "paperId": "2612.22794v1",
+      "published": "2026-12-14T17:51:40Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents",
+      "description": "Robot-Use Agents (RUAs) control physical manipulators by coupling vision-language models with 3D perception APIs and executable code. Existing RUAs, however, treat RGB-D back-projections and execution feedback as exact point estimates. Under realistic depth calibration drift, sensor noise, or mask d...",
+      "url": "https://arxiv.org/abs/2612.22791v1",
+      "paperId": "2612.22791v1",
+      "published": "2026-12-14T17:51:16Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya",
+      "description": "Hindi speakers write in Devanagari, in Roman script, and in Hinglish code-mixing, but safety alignment is trained mostly in English.   We audit Tiny Aya Global on requests that are semantically matched across five forms and score replies with a three-judge panel validated against human labels.   Att...",
+      "url": "https://arxiv.org/abs/2612.22788v1",
+      "paperId": "2612.22788v1",
+      "published": "2026-12-14T17:50:27Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback",
+      "description": "Can inference serve as the update rule of a training loop? We place a large language model (LLM) where an optimizer such as Adam normally sits: at every step it reads the evaluated weight vectors with their scalar losses and writes the complete next weight vector, and every valid proposal is execute...",
+      "url": "https://arxiv.org/abs/2612.22787v1",
+      "paperId": "2612.22787v1",
+      "published": "2026-12-14T17:50:21Z",
+      "source": "ArXiv",
+      "category": "cs.AI"
+    },
+    {
+      "name": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+      "description": "Molecular editing aims to achieve desired property changes while maintaining a task-appropriate relationship to the source molecule. In medicinal chemistry, this spans conservative analog design and broader scaffold exploration during hit-to-lead and lead optimization, where the appropriate degree o...",
+      "url": "https://arxiv.org/abs/2612.22775v1",
+      "paperId": "2612.22775v1",
+      "published": "2026-12-14T17:44:21Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+      "description": "Text-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation. Both paradigms still rely on a separately trained tracker, incurring heavy compute and semantic degradation when plans cannot be tracke...",
+      "url": "https://arxiv.org/abs/2612.22772v1",
+      "paperId": "2612.22772v1",
+      "published": "2026-12-14T17:42:28Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Procedural VFX Generation with AI Agents",
+      "description": "Professional visual effects (VFX) are authored as layered, procedural projects whose components, parameters, and timelines remain editable. Existing generative approaches instead synthesize flattened videos, limiting fine-grained control, reuse, and integration into authoring workflows. We introduce...",
+      "url": "https://arxiv.org/abs/2612.22765v1",
+      "paperId": "2612.22765v1",
+      "published": "2026-12-14T17:39:20Z",
+      "source": "ArXiv",
+      "category": "cs.CV"
+    },
+    {
+      "name": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+      "description": "Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large l...",
+      "url": "https://arxiv.org/abs/2612.22758v1",
+      "paperId": "2612.22758v1",
+      "published": "2026-12-14T17:32:56Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
+      "description": "LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability ...",
+      "url": "https://arxiv.org/abs/2612.22756v1",
+      "paperId": "2612.22756v1",
+      "published": "2026-12-14T17:31:57Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation",
+      "description": "Sample-efficient offline reinforcement learning with function approximation has attracted growing interest. However, how its sample complexity depends on the horizon remains unsettled. For a $γ$-discounted Markov decision process with effective horizon $H=1/(1-γ)$, under assumptions that allow polyn...",
+      "url": "https://arxiv.org/abs/2612.22753v1",
+      "paperId": "2612.22753v1",
+      "published": "2026-12-14T17:31:26Z",
+      "source": "ArXiv",
+      "category": "cs.LG"
+    },
+    {
+      "name": "LLM Code Judging Declines Less Than Code Writing in Low-Resource Programming Languages",
+      "description": "Large language models write much worse code in low-resource programming languages, which have little public code to learn from. We ask whether they also lose the ability to judge code in these languages, that is, to tell a correct program from an incorrect one. We test six open models ranging from 2...",
+      "url": "https://arxiv.org/abs/2612.22722v1",
+      "paperId": "2612.22722v1",
+      "published": "2026-12-14T17:18:21Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+      "description": "Long-context LLM serving is increasingly constrained by the memory capacity and bandwidth required to store and stream the KV cache. Existing low-bit KV-cache methods often apply rotations to keys or allocate precision heuristically for each key dimension, although key errors affect attention scores...",
+      "url": "https://arxiv.org/abs/2612.22714v1",
+      "paperId": "2612.22714v1",
+      "published": "2026-12-14T17:14:39Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "Do We Need Specialized Prompt Optimizers Anymore? A Prompt Harness for Turning Coding Agents into Prompt Scientists",
+      "description": "Automatic prompt optimization typically relies on specialized search algorithms designed specifically for instruction space. We ask whether an off-the-shelf coding agent, equipped only with standard file and shell tools, can replace dedicated prompt optimizers under bounded evaluation budgets. Empir...",
+      "url": "https://arxiv.org/abs/2612.22663v1",
+      "paperId": "2612.22663v1",
+      "published": "2026-12-14T16:46:29Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    },
+    {
+      "name": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+      "description": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native...",
+      "url": "https://arxiv.org/abs/2612.22634v1",
+      "paperId": "2612.22634v1",
+      "published": "2026-12-14T16:34:10Z",
+      "source": "ArXiv",
+      "category": "cs.CL"
+    }
+  ],
+  "totalModels": 42,
+  "totalPapers": 31
+}
